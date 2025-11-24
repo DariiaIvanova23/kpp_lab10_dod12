@@ -1,0 +1,11 @@
+D:\kpp\kpp10_dod12\bin\Debug\kpp10_dod12.exe.config
+D:\kpp\kpp10_dod12\bin\Debug\kpp10_dod12.exe
+D:\kpp\kpp10_dod12\bin\Debug\kpp10_dod12.pdb
+D:\kpp\kpp10_dod12\obj\Debug\kpp10_dod12.csproj.AssemblyReference.cache
+D:\kpp\kpp10_dod12\obj\Debug\kpp10_dod12.Properties.Resources.resources
+D:\kpp\kpp10_dod12\obj\Debug\kpp10_dod12.csproj.GenerateResource.cache
+D:\kpp\kpp10_dod12\obj\Debug\kpp10_dod12.csproj.CoreCompileInputs.cache
+D:\kpp\kpp10_dod12\obj\Debug\kpp10_dod12.exe
+D:\kpp\kpp10_dod12\obj\Debug\kpp10_dod12.pdb
+D:\kpp\kpp10_dod12\obj\Debug\kpp10_dod12.exe.config
+D:\kpp\kpp10_dod12\obj\Debug\kpp10_dod12.Form1.resources
